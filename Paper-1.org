@@ -34,6 +34,14 @@
 #+LATEX_HEADER: \newcommand\mycite[1]{\AtNextCite{\defcounter{maxnames}{1}}\citeauthor{#1}, \citeyear{#1}}
 #+STARTUP: overview, inlineimages
 
+* Journal
+[[https://www.the-cryosphere.net/egu_publications.html]]
+[[https://www.the-cryosphere.net/submission.html#templates]]
+
+** Resources
+*** TODO Overleaf; Alex do you still have capacity on your overleaf?
+
+
 * Introduction
 
 * Methods
