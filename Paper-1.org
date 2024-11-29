@@ -1,0 +1,45 @@
+#+title: Investigations into Antarctic fast ice using the CICE6 model in 'standalone' mode
+#+author: DP@$H{_2}O$
+#+EMAIL:  daniel.atwater@utas.edu.au
+#+OPTIONS: H:2 num:t 
+#+bibliography: ../references/refs_bbt.bib
+#+SETUPFILE: export/setup/theme-darksun-local.setup
+#+HTML_LINK_HOME: http://131.217.175.138/~ec2-user/
+#+HTML_MATHJAX: align: left indent: 5em tagside: right
+#+HTML_HEAD: <style type="text/css">body{ max-width:100%; margin: left;}</style>
+#+HTML_HEAD: <style type="text/css">
+#+HTML_HEAD: .styledtable col:nth-of-type(1) { width: 10%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(2) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(3) { width: 2.5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(4) { width: 2.5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(5) { width: 2.5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(6) { width: 2.5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(7) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(8) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(9) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(10) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(11) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(12) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(13) { width: 5%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(14) { width: 10%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(15) { width: 10%; }
+#+HTML_HEAD: .styledtable col:nth-of-type(16) { width: 20%; }
+#+HTML_HEAD: </style>
+#+KEYWORDS:  afim, sea ice, CICE, org-mode
+#+LANGUAGE:  en
+#+LATEX_HEADER: \usepackage{siunitx}
+#+LATEX_HEADER: \usepackage{amsmath}
+#+LATEX_HEADER: \usepackage[overload]{empheq}
+#+LATEX_HEADER: \usepackage[backend=biber,style=chicago-authordate,maxnames=1,maxcitenames=1]{biblatex}
+#+LATEX_HEADER: \newcommand\mycite[1]{\AtNextCite{\defcounter{maxnames}{1}}\citeauthor{#1}, \citeyear{#1}}
+#+STARTUP: overview, inlineimages
+
+* Introduction
+
+* Methods
+
+* Results
+
+* Discussion
+
+* Conclusion
