@@ -39,7 +39,7 @@
 [[https://www.the-cryosphere.net/submission.html#templates]]
 
 ** Resources
-*** TODO Overleaf; Alex do you still have capacity on your overleaf?
+*** TODO Overleaf; @adfraser do you still have capacity on your overleaf?
 
 
 * Introduction
