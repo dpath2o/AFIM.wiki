@@ -35,12 +35,10 @@
 #+STARTUP: overview, inlineimages
 
 * Journal
-[[https://www.the-cryosphere.net/egu_publications.html]]
-[[https://www.the-cryosphere.net/submission.html#templates]]
-
++ [[https://www.the-cryosphere.net/egu_publications.html]]
++ [[https://www.the-cryosphere.net/submission.html#templates]]
 ** Resources
-*** TODO Overleaf; @adfraser do you still have capacity on your overleaf?
-
+*** TODO Overleaf; Alex do you still have capacity on your overleaf?
 
 * Introduction
 
